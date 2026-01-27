@@ -1,22 +1,38 @@
 <!DOCTYPE html>
 <html lang="fr">
 	<head>
-		<title>Julien MARTIN - Portfolio</title>
+		<title>Julien MARTIN Développeur Web Full-Stack à Montpellier | Angular, Symfony, PHP</title>
 
 		<!-- Required meta tags-->
 		<meta charset="utf-8" />
 		<meta name="author" content="Julien MARTIN" />
-		<meta name="description" content="Julien MARTIN développeur Web (Angular, Symfony, PHP) à Montpellier" />
+		<meta name="description" content="Développeur Full-Stack à Montpellier spécialisé en Angular, React, Symfony et PHP. Création et refonte de sites web professionnels. +4 ans d'expérience." />
+		<meta name="keywords" content="développeur web Montpellier, développeur Angular Montpellier, développeur Symfony, développeur fullstack Hérault, création site web Montpellier, développeur PHP, développeur React" />
+
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<meta name="robots" content="index, follow">
 
-		<meta property="og:title" content="Julien MARTIN développeur Web(Angular, Symfony, PHP) à Montpellier" />
+		<meta property="og:title" content="Julien MARTIN - Développeur Web Full-Stack à Montpellier" />
 		<meta property="og:type" content="website" />
 		<meta property="og:url" content="https://www.martin-julien-dev.fr" />
 		<meta property="og:image" content="https://www.martin-julien-dev.fr/images/photo.JPG" />
-		<meta property="og:description" content="Julien MARTIN développeur Web à Montpellier" />
+		<meta property="og:description" content="Développeur Full-Stack spécialisé en Angular, React, Symfony et PHP. Basé à Montpellier." />
+		<meta property="og:locale" content="fr_FR" />
+
+		<!-- Twitter Card -->
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:title" content="Julien MARTIN - Développeur Web Full-Stack" />
+		<meta name="twitter:description" content="Développeur Full-Stack à Montpellier spécialisé en Angular, Symfony et PHP" />
+		<meta name="twitter:image" content="https://www.martin-julien-dev.fr/assets/images/photo.JPG" />
+
+		<!-- Canonical URL -->
+		<link rel="canonical" href="https://www.martin-julien-dev.fr" />
 
 		<link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+
+		<!-- Preload critical resources -->
+		<link rel="preload" href="assets/css/style.css" as="style" />
+		<link rel="preload" href="assets/font/bootstrap-icons.css" as="style" />
 
 		<!--icons-->
 		<link rel="stylesheet" href="assets/font/bootstrap-icons.css" />
@@ -35,6 +51,78 @@
 		<link rel="stylesheet" href="assets/css/style.css" type="text/css" />
 		<link rel="stylesheet" href="assets/css/glitch.css" type="text/css" />
 
+		<!-- JSON-LD Schema for Professional Service -->
+		<script type="application/ld+json">
+		{
+			"@context": "https://schema.org",
+			"@type": "ProfessionalService",
+			"name": "Julien MARTIN - Développeur Web",
+			"description": "Développeur Full-Stack spécialisé en Angular, React, Symfony et PHP. Création de sites web et applications web professionnelles.",
+			"image": "https://www.martin-julien-dev.fr/assets/images/photo.JPG",
+			"address": {
+				"@type": "PostalAddress",
+				"addressLocality": "Montpellier",
+				"addressRegion": "Occitanie",
+				"postalCode": "34000",
+				"addressCountry": "FR"
+			},
+			"email": "contact@martin-julien-dev.fr",
+			"url": "https://www.martin-julien-dev.fr",
+			"priceRange": "€€",
+			"telephone": "",
+			"sameAs": [
+				"https://www.linkedin.com/in/julien-martin-8b484954/",
+				"https://github.com/Julianomatt77"
+			],
+			"knowsAbout": [
+				"Angular",
+				"React",
+				"Symfony",
+				"PHP",
+				"TypeScript",
+				"JavaScript",
+				"Node.js",
+				"MySQL",
+				"MongoDB"
+			],
+			"areaServed": {
+				"@type": "City",
+				"name": "Montpellier"
+			}
+		}
+		</script>
+
+		<!-- JSON-LD Schema for Person -->
+		<script type="application/ld+json">
+		{
+			"@context": "https://schema.org",
+			"@type": "Person",
+			"name": "Julien MARTIN",
+			"jobTitle": "Développeur Web Full-Stack",
+			"url": "https://www.martin-julien-dev.fr",
+			"image": "https://www.martin-julien-dev.fr/assets/images/photo.JPG",
+			"email": "contact@martin-julien-dev.fr",
+			"address": {
+				"@type": "PostalAddress",
+				"addressLocality": "Montpellier",
+				"addressRegion": "Occitanie",
+				"addressCountry": "FR"
+			},
+			"sameAs": [
+				"https://www.linkedin.com/in/julien-martin-8b484954/",
+				"https://github.com/Julianomatt77"
+			],
+			"alumniOf": {
+				"@type": "EducationalOrganization",
+				"name": "Human Booster"
+			},
+			"worksFor": {
+				"@type": "Organization",
+				"name": "Tela Botanica"
+			}
+		}
+		</script>
+
 		<!-- Global site tag (gtag.js) - Google Analytics -->
 		<script async src="https://www.googletagmanager.com/gtag/js?id=G-KYCP7TSL7Z"></script>
 		<script>
@@ -51,7 +139,7 @@
 	</head>
 
 	<body id="main" class="bg-light">
-		<nav>
+		<nav role="navigation" aria-label="Navigation principale">
 			<div class="container">
 				<div class="d-flex justify-content-evenly mt-2">
 					<a class="title" href="#portfolio">Projets</a>
@@ -61,369 +149,375 @@
 			</div>
 		</nav>
 
-		<h1 id="headTitle" class="text-center" data-aos="fade-down" data-aos-duration="1500">Julien MARTIN</h1>
-		<div class="">
+		<header>
+			<h1 id="headTitle" class="text-center" data-aos="fade-down" data-aos-duration="1500">Julien MARTIN</h1>
 			<div class="text-center">
-				<a class="col-2 button mx-3" href="https://www.linkedin.com/in/julien-martin-8b484954/?locale=fr_FR" target="_blank"
-					><i class="bi bi-linkedin"></i
-				></a>
-				<a class="col-2 button mx-3" href="https://github.com/Julianomatt77" target="_blank"><i class="bi bi-github"></i></a>
-			</div>
-		</div>
-
-		<section id="presentation" class="my-3">
-			<div class="container">
-				<div class="row align-items-center">
-					<div class="col-1"></div>
-					<div class="col-lg-5 col-12 text-center" data-aos="fade-right" data-aos-duration="1500">
-						<img id="julien" src="assets/images/photo.JPG" class="rounded-pill img-fluid" alt="Julien Martin" height="300" width="300" />
-					</div>
-					<div class="col-lg-5 col-12 text-center mt-4" data-aos="fade-up-left" data-aos-duration="1500">
-						<h2 class="mb-4 lineUp">Développeur Fullstack (Angular, Symfony, PHP)</h2>
-
-						<p>Issue du monde de l'industrie, j'ai travaillé plus de 15 ans en France, Suisse et Angleterre dans le monde de l'aéronautique.</p>
-						<p>Je suis dorénavant développeur Fullstack sur Montpellier et vous accompagne dans vos projets de création ou modification de sites web.</p>
-					</div>
-				</div>
-			</div>
-		</section>
-
-		<section id="portfolio">
-			<div class="container">
-				<div>
-					<h2 class="text-center mb-4">Projets</h2>
-					
-					<div class="row my-5">
-						
-						<div class="col-lg-4 col-md-6 mx-0 px-2 my-2" data-aos="fade-up" data-aos-duration="1500">
-							<div class="card bg-light text-center">
-								<div class="card-picture-div">
-									<img src="assets/images/logo_demenagement_200x200.webp" class="img-fluid image" alt="image mon demenagement" title="Mon déménagement" height="200" width="200" />
-								</div>
-								<div class="card-content">
-									<h5 class="card-title fw-bold">Mon déménagement</h5>
-									<p>Application web permettant d'organiser votre déménagement en toute simplicité, depuis la sélection du déménageur, aux démarches administratives à effectuer, en passant par l'inventaire des cartons par pièce.</p>
-									
-									<p class="text-start">
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Angular 19</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">PHP 8</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Symfony 7</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">API platform</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">MySQL</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">HTML</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">CSS</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Tailwind CSS</span>
-									</p>
-								</div>
-								<div class="btn-div my-3">
-									<a href="https://mondemenagement.martin-julien-dev.fr/" target="_blank" class="btn btn-lg btn-primary">Voir le site</a>
-								</div>
-							</div>
-						</div>
-						
-						<div class="col-lg-4 col-md-6 mx-0 px-2 my-2" data-aos="fade-up" data-aos-duration="1500">
-							<div class="card bg-light text-center">
-								<div class="card-picture-div">
-									<img src="assets/images/logo_devisgenerator_200x200.webp" class="img-fluid image" alt="image Devis Generator" title="Devis Generator" height="200" width="200"/>
-								</div>
-								<div class="card-content">
-									<h5 class="card-title fw-bold">Devis Generator</h5>
-									<p>Application web permettant de créer des devis professionnels</p>
-									
-									<p class="text-start">
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">React 18</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">PHP 8</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Symfony 7</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">API platform</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">MySQL</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">HTML</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">CSS</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Tailwind CSS</span>
-									</p>
-								</div>
-								<div class="btn-div my-3">
-									<a href="https://devisgenerator.martin-julien-dev.fr/" target="_blank" class="btn btn-lg btn-primary">Voir le site</a>
-								</div>
-							</div>
-						</div>
-						
-						<div class="col-lg-4 col-md-6 mx-0 px-2 my-2" data-aos="fade-up" data-aos-duration="1500">
-							<div class="card bg-light text-center">
-								<div class="card-picture-div">
-									<img src="assets/images/moto-manager.png" class="img-fluid image" alt="moto manager.png" title="moto-manager" height="200" width="200"/>
-								</div>
-								<div class="card-content">
-									<h5 class="card-title fw-bold">Moto Manager</h5>
-									<p>Application web permettant de gérer les dépenses et entretiens réguliers de sa moto</p>
-
-									<p class="text-start">
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Angular 17</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">PHP 8</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Symfony 6</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">API platform</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">MySQL</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">HTML</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">CSS</span>
-									</p>
-								</div>
-								<div class="btn-div my-3">
-									<a href="https://moto-manager.martin-julien-dev.fr/" target="_blank" class="btn btn-lg btn-primary">Voir le site</a>
-								</div>
-							</div>
-						</div>
-
-						<div class="col-lg-4 col-md-6 mx-0 px-2 my-2" data-aos="fade-up" data-aos-duration="1500">
-							<div class="card bg-light text-center d-flex flex-column justify-content-between">
-								<div class="card-picture-div">
-									<img src="assets/images/JM-comptesB.JPG" class="img-fluid image" alt="Compty logo" title="Compty" height="200" width="200"/>
-								</div>
-								<div class="card-content">
-									<h5 class="card-title fw-bold">Compty</h5>
-									<p>Application web permettant de gérer ses comptes bancaires et comptes épargne.</p>
-
-									<p class="text-start">
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Angular 14</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">NodeJS</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">ExpressJS</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">MongoDB</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">HTML</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">CSS</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Bootstrap</span>
-									</p>
-								</div>
-								<div class="btn-div my-3">
-									<a href="https://compty.martin-julien-dev.fr/" target="_blank" class="btn btn-lg btn-primary">Voir le site</a>
-								</div>
-							</div>
-						</div>
-
-						<div class="col-lg-4 col-md-6 mx-0 px-2 my-2" data-aos="fade-up" data-aos-duration="1500">
-							<div class="card bg-light text-center">
-								<div class="card-picture-div">
-									<img src="assets/images/batchy.png" class="img-fluid image" alt="Batchy screenshot" title="Batchy" height="200" width="200"/>
-								</div>
-								<div class="card-content">
-									<h5 class="card-title fw-bold">Batchy</h5>
-									<p>
-										Application web facilitant les séances de batch cooking. Elle vous permet d'ajouter vos recettes et de faire votre liste de
-										courses. (Non maintenu)
-									</p>
-
-									<p class="text-start">
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">PHP 8</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Symfony 6</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">MySQL</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">HTML</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">CSS</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">SASS</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Bootstrap</span>
-									</p>
-								</div>
-								<div class="btn-div my-3">
-<!--									<a href="https://batchy.martin-julien-dev.fr/" target="_blank" class="btn btn-lg btn-primary">Voir le site</a>-->
-								</div>
-							</div>
-						</div>
-
-						<div class="col-lg-4 col-md-6 mx-0 px-2 my-2" data-aos="fade-up" data-aos-duration="1500">
-							<div class="card bg-light text-center">
-								<div class="card-picture-div">
-									<img src="assets/images/BC.jpg" class="img-fluid image" alt="La Nîmes'Alerie" title="La Nîmes'Alerie" height="200" width="200"/>
-								</div>
-								<div class="card-content">
-									<h5 class="card-title fw-bold">La Nîmes'Alerie</h5>
-									<p>
-										Site de e-commerce sur le thème d'une animalerie réalisé en tant que Business Case durant ma formation de Developpeur Web & Web
-										Mobile. (Non maintenu)
-									</p>
-
-									<p class="text-start">
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">PHP 8</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Symfony 6</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">MySQL</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Angular 13</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">HTML</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">CSS</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">SASS</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Bootstrap</span>
-										<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Javascript</span>
-									</p>
-								</div>
-								<div class="btn-div my-3">
-<!--									<a href="https://nimesalerie.martin-julien-dev.fr/" target="_blank" class="btn btn-lg btn-primary">Voir le site</a>-->
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</section>
-
-		<section id="experience">
-			<div class="container">
-				<h2 class="text-center mb-4">Expérience Professionnelle</h2>
-
-				<div class="row justify-content-center step">
-					<div class="col-lg-3">
-						<p class="text-start">Depuis Novembre 2022</p>
-					</div>
-
-					<div class="col-lg-9">
-						<p class="text-start">
-							Développeur Full-Stack chez
-							<a href="https://www.tela-botanica.org/" target="_blank">Tela Botanica.</a><br />
-							Développement d'applications botanistes et sites web botanistes sous PHP et
-							Symfony (<a href="https://www.obs-saisons.fr/" target="_blank" title="https://www.obs-saisons.fr/"><b>Observatoire des Saisons</b></a>, API de l’application mobile <a href="https://www.tela-botanica.org/smartflore-services/" target="_blank" title="API Smart'Flore"><b>Smart’Flore</b></a> à l'aide d'api platform).<br />
-							Développement de la <a href="https://www.tela-botanica.org/tbmaps/" target="_blank" title="tb maps"><b>carte multicouches</b></a> sous Angular 17 pour le site de Tela Botanica. <br />
-							Refonte complète de l’outil <a href="https://www.tela-botanica.org/appli:identiplante/" target="_blank"><b>identiplante</b></a> sous angular 18. <br/>
-							Refonte du <a href="https://www.tela-botanica.org/widget:cel:photo" target="_blank" title="Widget Photo"><b>widget photo</b></a> en PHP 7 et javascipt vanilla. <br />
-							Développement d'un thème personnalisé Wordpress pour le site
-<!--							<a href="https://botascopia.tela- -->
-<!--								botanica.org/" target="_blank" title="Botascopia">-->
-								<b>Botascopia</b>
-<!--							</a>-->
-							<br>
-							Développement d'un script de synchronisation d'observations en collaboration (Symfony) avec <a href="https://plantnet.org/" target="_blank" title="Pl@ntNet"><b>Pl@ntnet</b></a>. <br />
-							Administration des systèmes informatiques et des serveurs (Linux).<br />
-							Développement d'API RESTs (Symfony) et de web services (PHP) <br>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Angular 17 et 18</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Symfony 5 et 6</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">API platform</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">PHP 7</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">PHP 8</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">MySQL</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Wordpress</span>
-						</p>
-					</div>
-				</div>
-
-				<div class="row justify-content-center step">
-					<div class="col-lg-3">
-						<p class="text-start">Août 2022 à Novembre 2022</p>
-					</div>
-
-					<div class="col-lg-9">
-						<p class="text-start">
-							Développeur Full-Stack. <br />
-							Développement participatif du jeu en ligne <a href="https://www.nord-vs-sud.fr/" target="_blank">www.nord-vs-sud.fr</a>.<br />
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">PHP 8</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">MySQL</span>
-						</p>
-					</div>
-				</div>
-				<div class="row justify-content-center step">
-					<div class="col-lg-3">
-						<p class="text-start">Juillet 2022 à Août 2022</p>
-					</div>
-
-					<div class="col-lg-9">
-						<p class="text-start">
-							Développeur Full-Stack. <br />
-							Développement d'une application web permettant de gérer ses comptes bancaires et comptes épargne.<br />
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">MongoDb</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">ExpressJS</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Angular</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">NodeJS</span>
-						</p>
-					</div>
-				</div>
-				<div class="row justify-content-center step">
-					<div class="col-lg-3">
-						<p class="text-start">Avril 2022 à Juin 2022</p>
-					</div>
-
-					<div class="col-lg-9">
-						<p class="text-start">
-							Développeur Full-Stack chez
-							<a href="https://www.sumseo.com/" target="_blank">Semwee.</a><br />
-							Développement d'une application de marketing digital.<br />
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">MongoDb</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">ExpressJS</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Angular</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">NodeJS</span>
-						</p>
-					</div>
-				</div>
-
-				<div class="row justify-content-center step">
-					<div class="col-lg-3">
-						<p class="text-start">Septembre 2021 à Juin 2022</p>
-					</div>
-
-					<div class="col-lg-9">
-						<p class="text-start">
-							Formation de développeur Web et Web Mobile chez
-							<a href="https://humanbooster.com/" target="_blank">Human Booster.</a><br />
-							Titre Professionnel RNCP de niveau 5 (niveau bac+2).
-						</p>
-					</div>
-				</div>
-
-				<div class="row justify-content-center step">
-					<div class="col-lg-3">
-						<p class="text-start">Décembre 2005 à mars 2021</p>
-					</div>
-
-					<div class="col-lg-9">
-						<p class="text-start">
-							Diverses expériences en conception mécanique, principalement dans l'Aéronautique.<br />
-							5 ans d'expérience en Angleterre (Cambridge), et 6 ans en Suisse (Basel).
-						</p>
-					</div>
-				</div>
-			</div>
-		</section>
-
-		<section id="competences">
-			<div class="container text-center">
-				<h2 class="mb-4">Compétences / Technologies</h2>
-				<div class="text-center">
-					<div class="row">
-						<div>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Angular</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">React</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Typescript</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">PHP</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Symfony</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">API platform</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">NodeJS</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">ExpressJS</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">MySQL</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">MongoDB</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Javascript</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">HTML</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">CSS</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Bootstrap</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Wordpress</span>
-							<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Git</span>
-						</div>
-					</div>
-				</div>
-			</div>
-		</section>
-
-		<section id="contact">
-			<div class="container text-center">
-				<h2 class="mb-4">Contact</h2>
-				<div data-aos="zoom-in" data-aos-duration="1500">
-					<a href="mailto: contact@martin-julien-dev.fr" target="_blank">contact@martin-julien-dev.fr</a>
-				</div>
-			</div>
-		</section>
-
-		<!-- bouton up -->
-		<div class="container">
-			<div class="col-12">
-				<a href="#headTitle">
-					<div class="text-end me-5">
-						<i class="fs-5 border border-2 rounded p-2 fas fa-chevron-up"></i>
-					</div>
+				<a class="col-2 button mx-3" href="https://www.linkedin.com/in/julien-martin-8b484954/?locale=fr_FR" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn de Julien Martin">
+					<i class="bi bi-linkedin"></i>
+				</a>
+				<a class="col-2 button mx-3" href="https://github.com/Julianomatt77" target="_blank" rel="noopener noreferrer" aria-label="Profil GitHub de Julien Martin">
+					<i class="bi bi-github"></i>
 				</a>
 			</div>
-		</div>
+		</header>
+
+		<main>
+			<section id="presentation" class="my-3" aria-labelledby="presentation-title">
+				<div class="container">
+					<div class="row align-items-center">
+						<div class="col-1"></div>
+						<div class="col-lg-5 col-12 text-center" data-aos="fade-right" data-aos-duration="1500">
+							<img id="julien" src="assets/images/photo.JPG" class="rounded-pill img-fluid" alt="Julien Martin, développeur web full-stack à Montpellier" height="300" width="300" />
+						</div>
+						<div class="col-lg-5 col-12 text-center mt-4" data-aos="fade-up-left" data-aos-duration="1500">
+							<h2>Développeur Full-Stack Angular, React & Symfony à Montpellier</h2>
+
+							<p>Issue du monde de l'industrie, j'ai travaillé plus de 15 ans en France, Suisse et Angleterre dans le monde de l'aéronautique.</p>
+							<p>Je suis dorénavant développeur Fullstack sur Montpellier et vous accompagne dans vos projets de création ou modification de sites web.</p>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="portfolio" aria-labelledby="portfolio-title">
+				<div class="container">
+					<div>
+						<h2 class="text-center mb-4">Projets</h2>
+						
+						<div class="row my-5">
+							
+							<article class="col-lg-4 col-md-6 mx-0 px-2 my-2" data-aos="fade-up" data-aos-duration="1500">
+								<div class="card bg-light text-center">
+									<div class="card-picture-div">
+										<img src="assets/images/logo_demenagement_200x200.webp" class="img-fluid image" alt="Application web Mon Déménagement développée en Angular et Symfony" title="Mon déménagement" height="200" width="200" loading="lazy"/>
+									</div>
+									<div class="card-content">
+										<h5 class="card-title fw-bold">Mon déménagement</h5>
+										<p>Application web permettant d'organiser votre déménagement en toute simplicité, depuis la sélection du déménageur, aux démarches administratives à effectuer, en passant par l'inventaire des cartons par pièce.</p>
+										
+										<p class="text-start">
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Angular 19</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">PHP 8</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Symfony 7</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">API platform</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">MySQL</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">HTML</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">CSS</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Tailwind CSS</span>
+										</p>
+									</div>
+									<div class="btn-div my-3">
+										<a href="https://mondemenagement.martin-julien-dev.fr/" target="_blank" class="btn btn-lg btn-primary" rel="noopener noreferrer">Voir le site</a>
+									</div>
+								</div>
+							</article>
+							
+							<article class="col-lg-4 col-md-6 mx-0 px-2 my-2" data-aos="fade-up" data-aos-duration="1500">
+								<div class="card bg-light text-center">
+									<div class="card-picture-div">
+										<img src="assets/images/logo_devisgenerator_200x200.webp" class="img-fluid image" alt="Application Devis Generator développée en React et Symfony" title="Devis Generator" height="200" width="200" loading="lazy"/>
+									</div>
+									<div class="card-content">
+										<h5 class="card-title fw-bold">Devis Generator</h5>
+										<p>Application web permettant de créer des devis professionnels</p>
+										
+										<p class="text-start">
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">React 18</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">PHP 8</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Symfony 7</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">API platform</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">MySQL</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">HTML</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">CSS</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Tailwind CSS</span>
+										</p>
+									</div>
+									<div class="btn-div my-3">
+										<a href="https://devisgenerator.martin-julien-dev.fr/" target="_blank" class="btn btn-lg btn-primary" rel="noopener noreferrer">Voir le site</a>
+									</div>
+								</div>
+							</article>
+							
+							<article class="col-lg-4 col-md-6 mx-0 px-2 my-2" data-aos="fade-up" data-aos-duration="1500">
+								<div class="card bg-light text-center">
+									<div class="card-picture-div">
+										<img src="assets/images/moto-manager_200x200.webp" class="img-fluid image" alt="Application Moto Manager développée en Angular et Symfony" title="moto-manager" height="200" width="200" loading="lazy"/>
+									</div>
+									<div class="card-content">
+										<h5 class="card-title fw-bold">Moto Manager</h5>
+										<p>Application web permettant de gérer les dépenses et entretiens réguliers de sa moto</p>
+
+										<p class="text-start">
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Angular 17</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">PHP 8</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Symfony 6</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">API platform</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">MySQL</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">HTML</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">CSS</span>
+										</p>
+									</div>
+									<div class="btn-div my-3">
+										<a href="https://moto-manager.martin-julien-dev.fr/" target="_blank" class="btn btn-lg btn-primary" rel="noopener noreferrer">Voir le site</a>
+									</div>
+								</div>
+							</article>
+
+							<article class="col-lg-4 col-md-6 mx-0 px-2 my-2" data-aos="fade-up" data-aos-duration="1500">
+								<div class="card bg-light text-center d-flex flex-column justify-content-between">
+									<div class="card-picture-div">
+										<img src="assets/images/logo_compty_200x200.webp" class="img-fluid image" alt="Application Compty de gestion bancaire développée en Angular et Node.js" title="Compty" height="200" width="200" loading="lazy"/>
+									</div>
+									<div class="card-content">
+										<h5 class="card-title fw-bold">Compty</h5>
+										<p>Application web permettant de gérer ses comptes bancaires et comptes épargne.</p>
+
+										<p class="text-start">
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Angular 14</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">NodeJS</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">ExpressJS</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">MongoDB</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">HTML</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">CSS</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Bootstrap</span>
+										</p>
+									</div>
+									<div class="btn-div my-3">
+										<a href="https://compty.martin-julien-dev.fr/" target="_blank" class="btn btn-lg btn-primary" rel="noopener noreferrer">Voir le site</a>
+									</div>
+								</div>
+							</article>
+
+							<article class="col-lg-4 col-md-6 mx-0 px-2 my-2" data-aos="fade-up" data-aos-duration="1500">
+								<div class="card bg-light text-center">
+									<div class="card-picture-div">
+										<img src="assets/images/batchy.png" class="img-fluid image" alt="Application Batchy de batch cooking développée en Symfony" title="Batchy" height="200" width="200" loading="lazy"/>
+									</div>
+									<div class="card-content">
+										<h5 class="card-title fw-bold">Batchy</h5>
+										<p>
+											Application web facilitant les séances de batch cooking. Elle vous permet d'ajouter vos recettes et de faire votre liste de
+											courses. (Non maintenu)
+										</p>
+
+										<p class="text-start">
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">PHP 8</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Symfony 6</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">MySQL</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">HTML</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">CSS</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">SASS</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Bootstrap</span>
+										</p>
+									</div>
+									<div class="btn-div my-3">
+	<!--									<a href="https://batchy.martin-julien-dev.fr/" target="_blank" class="btn btn-lg btn-primary" rel="noopener noreferrer">Voir le site</a>-->
+									</div>
+								</div>
+							</article>
+
+							<article class="col-lg-4 col-md-6 mx-0 px-2 my-2" data-aos="fade-up" data-aos-duration="1500">
+								<div class="card bg-light text-center">
+									<div class="card-picture-div">
+										<img src="assets/images/BC.jpg" class="img-fluid image" alt="Site e-commerce La Nîmes'Alerie développé en Angular et Symfony" title="La Nîmes'Alerie" height="200" width="200" loading="lazy"/>
+									</div>
+									<div class="card-content">
+										<h5 class="card-title fw-bold">La Nîmes'Alerie</h5>
+										<p>
+											Site de e-commerce sur le thème d'une animalerie réalisé en tant que Business Case durant ma formation de Developpeur Web & Web
+											Mobile. (Non maintenu)
+										</p>
+
+										<p class="text-start">
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">PHP 8</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Symfony 6</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">MySQL</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Angular 13</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">HTML</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">CSS</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">SASS</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Bootstrap</span>
+											<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Javascript</span>
+										</p>
+									</div>
+									<div class="btn-div my-3">
+	<!--									<a href="https://nimesalerie.martin-julien-dev.fr/" target="_blank" class="btn btn-lg btn-primary" rel="noopener noreferrer">Voir le site</a>-->
+									</div>
+								</div>
+							</article>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="experience" aria-labelledby="experience-title">
+				<div class="container">
+					<h2 class="text-center mb-4">Expérience Professionnelle</h2>
+
+					<div class="row justify-content-center step">
+						<div class="col-lg-3">
+							<p class="text-start">Depuis Novembre 2022</p>
+						</div>
+
+						<div class="col-lg-9">
+							<p class="text-start">
+								Développeur Full-Stack chez
+								<a href="https://www.tela-botanica.org/" target="_blank" rel="noopener noreferrer">Tela Botanica.</a><br />
+								Développement d'applications botanistes et sites web botanistes sous PHP et
+								Symfony (<a href="https://www.obs-saisons.fr/" target="_blank" title="https://www.obs-saisons.fr/" rel="noopener noreferrer"><b>Observatoire des Saisons</b></a>, API de l’application mobile <a href="https://www.tela-botanica.org/smartflore-services/" target="_blank" title="API Smart'Flore"><b>Smart’Flore</b></a> à l'aide d'api platform).<br />
+								Développement de la <a href="https://www.tela-botanica.org/tbmaps/" target="_blank" title="tb maps" rel="noopener noreferrer"><b>carte multicouches</b></a> sous Angular 17 pour le site de Tela Botanica. <br />
+								Refonte complète de l’outil <a href="https://www.tela-botanica.org/appli:identiplante/" target="_blank" rel="noopener noreferrer"><b>identiplante</b></a> sous angular 18. <br/>
+								Refonte du <a href="https://www.tela-botanica.org/widget:cel:photo" target="_blank" title="Widget Photo" rel="noopener noreferrer"><b>widget photo</b></a> en PHP 7 et javascipt vanilla. <br />
+								Développement d'un thème personnalisé Wordpress pour le site
+	<!--							<a href="https://botascopia.tela- -->
+	<!--								botanica.org/" target="_blank" title="Botascopia">-->
+									<b>Botascopia</b>
+	<!--							</a>-->
+								<br>
+								Développement d'un script de synchronisation d'observations en collaboration (Symfony) avec <a href="https://plantnet.org/" target="_blank" title="Pl@ntNet" rel="noopener noreferrer"><b>Pl@ntnet</b></a>. <br />
+								Administration des systèmes informatiques et des serveurs (Linux).<br />
+								Développement d'API RESTs (Symfony) et de web services (PHP) <br>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Angular 17 et 18</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Symfony 5 et 6</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">API platform</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">PHP 7</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">PHP 8</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">MySQL</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Wordpress</span>
+							</p>
+						</div>
+					</div>
+
+					<div class="row justify-content-center step">
+						<div class="col-lg-3">
+							<p class="text-start">Août 2022 à Novembre 2022</p>
+						</div>
+
+						<div class="col-lg-9">
+							<p class="text-start">
+								Développeur Full-Stack. <br />
+								Développement participatif du jeu en ligne <a href="https://www.nord-vs-sud.fr/" target="_blank">www.nord-vs-sud.fr</a>.<br />
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">PHP 8</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">MySQL</span>
+							</p>
+						</div>
+					</div>
+					<div class="row justify-content-center step">
+						<div class="col-lg-3">
+							<p class="text-start">Juillet 2022 à Août 2022</p>
+						</div>
+
+						<div class="col-lg-9">
+							<p class="text-start">
+								Développeur Full-Stack. <br />
+								Développement d'une application web permettant de gérer ses comptes bancaires et comptes épargne.<br />
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">MongoDb</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">ExpressJS</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Angular</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">NodeJS</span>
+							</p>
+						</div>
+					</div>
+					<div class="row justify-content-center step">
+						<div class="col-lg-3">
+							<p class="text-start">Avril 2022 à Juin 2022</p>
+						</div>
+
+						<div class="col-lg-9">
+							<p class="text-start">
+								Développeur Full-Stack chez
+								<a href="https://www.sumseo.com/" target="_blank">Semwee.</a><br />
+								Développement d'une application de marketing digital.<br />
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">MongoDb</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">ExpressJS</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Angular</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">NodeJS</span>
+							</p>
+						</div>
+					</div>
+
+					<div class="row justify-content-center step">
+						<div class="col-lg-3">
+							<p class="text-start">Septembre 2021 à Juin 2022</p>
+						</div>
+
+						<div class="col-lg-9">
+							<p class="text-start">
+								Formation de développeur Web et Web Mobile chez
+								<a href="https://humanbooster.com/" target="_blank">Human Booster.</a><br />
+								Titre Professionnel RNCP de niveau 5 (niveau bac+2).
+							</p>
+						</div>
+					</div>
+
+					<div class="row justify-content-center step">
+						<div class="col-lg-3">
+							<p class="text-start">Décembre 2005 à mars 2021</p>
+						</div>
+
+						<div class="col-lg-9">
+							<p class="text-start">
+								Diverses expériences en conception mécanique, principalement dans l'Aéronautique.<br />
+								5 ans d'expérience en Angleterre (Cambridge), et 6 ans en Suisse (Basel).
+							</p>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="competences" aria-labelledby="competences-title">
+				<div class="container text-center">
+					<h2 class="mb-4">Compétences / Technologies</h2>
+					<div class="text-center">
+						<div class="row">
+							<div>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Angular</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">React</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Typescript</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">PHP</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Symfony</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">API platform</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">NodeJS</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">ExpressJS</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">MySQL</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">MongoDB</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Javascript</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">HTML</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">CSS</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Bootstrap</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Wordpress</span>
+								<span class="badge bg-dark lightBlue opacity-50 mt-2 mx-2 text-start">Git</span>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="contact" aria-labelledby="contact-title">
+				<div class="container text-center">
+					<h2 id="contact-title" class="mb-4">Contact</h2>
+					<div data-aos="zoom-in" data-aos-duration="1500">
+						<a href="mailto:contact@martin-julien-dev.fr" target="_blank" rel="noopener noreferrer">contact@martin-julien-dev.fr</a>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<!-- bouton up -->
+		<aside>
+			<div class="container">
+				<div class="col-12">
+					<a href="#headTitle" aria-label="Retour en haut de page">
+						<div class="text-end me-5">
+							<i class="fs-5 border border-2 rounded p-2 fas fa-chevron-up"></i>
+						</div>
+					</a>
+				</div>
+			</div>
+		</aside>
 
 		<footer>
-			<p class="text-center">Site designed by Julien MARTIN, copyright 2022, tous droits réservés.</p>
+			<p class="text-center">Site développé par Julien MARTIN, copyright 2022, tous droits réservés.</p>
 		</footer>
 
 		<!--------  SCRIPTS ----------------->
