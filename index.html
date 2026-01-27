@@ -42,9 +42,9 @@
 		<link href="assets/bootstrap-5.2.0-dist/css/bootstrap.min.css" rel="stylesheet" />
 
 		<!--aos librairie-->
-		<script src="assets/aos-master/dist/aos.js" crossorigin="anonymous">
+		<!-- <script src="assets/aos-master/dist/aos.js" crossorigin="anonymous">
 			AOS.init();
-		</script>
+		</script> -->
 		<link href="assets/aos-master/dist/aos.css" rel="stylesheet" />
 
 		<!--css file-->
@@ -167,7 +167,7 @@
 					<div class="row align-items-center">
 						<div class="col-1"></div>
 						<div class="col-lg-5 col-12 text-center" data-aos="fade-right" data-aos-duration="1500">
-							<img id="julien" src="assets/images/photo.JPG" class="rounded-pill img-fluid" alt="Julien Martin, développeur web full-stack à Montpellier" height="300" width="300" />
+							<img id="julien" src="assets/images/photo.JPG" class="rounded-pill img-fluid" alt="Julien Martin, développeur web full-stack à Montpellier" height="300" width="300" fetchpriority=high />
 						</div>
 						<div class="col-lg-5 col-12 text-center mt-4" data-aos="fade-up-left" data-aos-duration="1500">
 							<h2>Développeur Full-Stack Angular, React & Symfony à Montpellier</h2>
@@ -189,7 +189,7 @@
 							<article class="col-lg-4 col-md-6 mx-0 px-2 my-2" data-aos="fade-up" data-aos-duration="1500">
 								<div class="card bg-light text-center">
 									<div class="card-picture-div">
-										<img src="assets/images/logo_demenagement_200x200.webp" class="img-fluid image" alt="Application web Mon Déménagement développée en Angular et Symfony" title="Mon déménagement" height="200" width="200" loading="lazy"/>
+										<img src="assets/images/logo_demenagement_200x200.webp" class="img-fluid image" alt="Application web Mon Déménagement développée en Angular et Symfony" title="Mon déménagement" height="200" width="200" fetchpriority=high />
 									</div>
 									<div class="card-content">
 										<h5 class="card-title fw-bold">Mon déménagement</h5>
@@ -522,6 +522,15 @@
 
 		<!--------  SCRIPTS ----------------->
 		<script src="assets/bootstrap-5.2.0-dist/js/bootstrap.bundle.min.js"></script>
+		<script src="assets/aos-master/dist/aos.js" defer></script>
 		<script src="assets/js/main.js"></script>
+		<!-- Initialisation AOS après le chargement -->
+		<script>
+			window.addEventListener('load', function() {
+				if (typeof AOS !== 'undefined') {
+					AOS.init();
+				}
+			});
+		</script>
 	</body>
 </html>
