@@ -115,9 +115,10 @@ nav {
 /**********************
 ***** PRESENTATION ***
 **********************/
-#presentation .container {
+#presentation {
   margin-top: 50px;
-  margin-bottom: 150px;
+  height: calc(100vh - 295px);
+  border: #202b67 2px dotted;
 }
 
 .bi-linkedin {
@@ -288,12 +289,20 @@ footer p {
 /**************
 ******** CHEVRON UP *******
 *******************/
-.fa-chevron-up {
+.bi-chevron-double-up {
   position: fixed;
   top: 90%;
   left: 5%;
   border: 3px solid #202b67 !important;
 }
+
+.bi-chevron-double-up:hover {
+  color: #eefbfb !important;
+  background-color: #202b67 !important;
+  border-color: #202b67 !important;
+  transition: all 0.3s ease-in-out;
+}
+
 
 /************************************/
 /* Responsive */
@@ -322,8 +331,8 @@ footer p {
   h1 text {
     font-size: 2em !important;
   }
-  #presentation .container {
-    margin-top: 0px;
+  #presentation {
+    height: 100%;
     margin-bottom: 50px;
   }
   #portfolio .container {
