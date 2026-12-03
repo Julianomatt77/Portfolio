@@ -1,9 +1,5 @@
 User-agent: *
 Allow: /
 
-# Disallow admin and private directories if any
-Disallow: /admin/
-Disallow: /private/
-
 # Sitemap location
 Sitemap: https://www.martin-julien-dev.fr/sitemap.xml
